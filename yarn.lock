@@ -4243,7 +4243,7 @@ __metadata:
     prettier: ^2.6.2
     react: ^19.3.1
     react-dom: ^19.3.1
-    react-hook-form: ^7.92.0
+    react-hook-form: ^7.93.0
     react-i18next: ^16.6.6
     react-icons: ^5.4.0
     react-intersection-observer: ^8.34.0
@@ -9390,16 +9390,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-hook-form@npm:^7.92.0":
-  version: 7.92.0
-  resolution: "react-hook-form@npm:7.92.0"
+"react-hook-form@npm:^7.93.0":
+  version: 7.93.0
+  resolution: "react-hook-form@npm:7.93.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.8.0 || ^17 || ^18 || ^19
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: d0a73067b875c4f0bb5fd8751f19a840e8eea2df7ba28b19c6f0a9bef60c10d892b2cfbb0c32e97ce1647783de62cda43aa1d1716a4fcddd44c48d3ecb00cf33
+  checksum: 1c74478a0a86927b4fd175cdb75d6d217d97bed6556d063891a1d39090b577a036b1e88a79d5d2befb3b4a83b4f34bea17882ca8b4e7e549de1128ecf44ed977
   languageName: node
   linkType: hard
 

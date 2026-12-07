@@ -2172,10 +2172,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/manrope@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/manrope@npm:5.3.0"
-  checksum: 2a5985e330b3aac899157d25da8efb3ece0537728bf7e9a171596189f85e4cf9bd1d4229f66bd033ef9eee8f2d28f9b09eba64877bafb25acd04f5700aacde55
+"@fontsource-variable/manrope@npm:^5.3.2":
+  version: 5.3.2
+  resolution: "@fontsource-variable/manrope@npm:5.3.2"
+  checksum: c5abef639052455ae1406bbd9728cfee39c21e8ef172348c23a59fda8d1e2879d3dd739d0317091eef65aec1f4488fb8795bc4bedc6d7e3eeff60ba6468e08db
   languageName: node
   linkType: hard
 
@@ -4218,7 +4218,7 @@ __metadata:
     "@emotion/react": ^11.14.0
     "@emotion/styled": ^11.14.1
     "@eslint/eslintrc": ^3.3.7
-    "@fontsource-variable/manrope": ^5.3.0
+    "@fontsource-variable/manrope": ^5.3.2
     "@hookform/resolvers": ^2.9.11
     "@next/bundle-analyzer": ^16.2.1
     "@types/node": ^24.12.0
